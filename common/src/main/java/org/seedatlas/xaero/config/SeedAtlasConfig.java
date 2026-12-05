@@ -259,10 +259,12 @@ public final class SeedAtlasConfig {
 
 	/** Returns the configured sample height, falling back to Overworld for custom dimensions. */
 	public synchronized int yFor(final String dimensionId) {
-		if ("minecraft:the_nether".equals(dimensionId) || "the_nether".equals(dimensionId) || "nether".equals(dimensionId)) {
+		if ("minecraft:the_nether".equals(dimensionId) || "resource:the_nether".equals(dimensionId)
+				|| "the_nether".equals(dimensionId) || "nether".equals(dimensionId)) {
 			return this.netherY;
 		}
-		if ("minecraft:the_end".equals(dimensionId) || "the_end".equals(dimensionId) || "end".equals(dimensionId)) {
+		if ("minecraft:the_end".equals(dimensionId) || "resource:the_end".equals(dimensionId)
+				|| "the_end".equals(dimensionId) || "end".equals(dimensionId)) {
 			return this.endY;
 		}
 		return this.overworldY;
