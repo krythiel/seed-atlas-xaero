@@ -270,6 +270,15 @@ public final class SeedAtlasXaeroIntegration {
         if (Level.END.equals(dimension)) {
             return Dimension.END;
         }
+        if (dimension != null) {
+            String id = dimension.identifier().toString();
+            if ("resource:the_nether".equals(id)) {
+                return Dimension.NETHER;
+            }
+            if ("resource:the_end".equals(id)) {
+                return Dimension.END;
+            }
+        }
         return null;
     }
 
